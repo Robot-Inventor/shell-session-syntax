@@ -5,9 +5,9 @@
         "https://github.com/jeff-hykin/better-shell-syntax/",
         "https://github.com/github-linguist/linguist/"
     ],
-    "lastUpdated": "2026-12-07T05:50:29.756Z",
+    "lastUpdated": "2026-12-14T12:01:47.180Z",
     "shellGrammarVersion": "02b319d961f1396b35981139d38c572134806cb5",
-    "shellSessionGrammarVersion": "v9.8.1",
+    "shellSessionGrammarVersion": "v9.8.2",
     "aliases": [
         "console"
     ],
