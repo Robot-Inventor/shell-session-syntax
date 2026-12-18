@@ -2,42 +2,45 @@
   "name": "@robot-inventor/shell-session-syntax",
   "version": "4.5.0",
   "description": "Grammar files for better syntax highlight of Shell Session.",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "type": "module",
-  "files": [
-    "dist",
-    "syntaxes"
-  ],
-  "scripts": {
-    "build": "bun ./scripts/generate.ts && tsrs",
-    "ci:version": "changeset version",
-    "ci:publish": "tsrs && changeset publish"
+  "homepage": "https://github.com/Robot-Inventor/shell-session-syntax#readme",
+  "bugs": {
+    "url": "https://github.com/Robot-Inventor/shell-session-syntax/issues"
   },
-  "publishConfig": {
-    "access": "public",
-    "provenance": true
-  },
+  "license": "MIT",
+  "author": "Robot-Inventor",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Robot-Inventor/shell-session-syntax.git"
   },
-  "author": "Robot-Inventor",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/Robot-Inventor/shell-session-syntax/issues"
+  "files": [
+    "dist",
+    "syntaxes"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   },
-  "homepage": "https://github.com/Robot-Inventor/shell-session-syntax#readme",
+  "scripts": {
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "build": "bun ./scripts/generate.ts && tsrs",
+    "ci:version": "changeset version",
+    "ci:publish": "tsrs && changeset publish"
+  },
+  "dependencies": {
+    "shiki": "^4.0.0"
+  },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "@robot-inventor/tsconfig-base": "^7.0.0",
     "@types/node": "^26.6.5",
+    "oxfmt": "^0.83.0",
     "rss-parser": "^3.13.0",
     "tar": "^8.0.0",
     "tsrs": "^7.1.0-rc.5"
-  },
-  "dependencies": {
-    "shiki": "^4.0.0"
   }
 }

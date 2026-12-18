@@ -1,19 +1,19 @@
 # shell-session-syntax
 
-Grammar files for better syntax highlight of Shell Session. This repository provides a TextMate grammar file in JSON format for ``shellsession`` syntax highlighting.
+Grammar files for better syntax highlight of Shell Session. This repository provides a TextMate grammar file in JSON format for `shellsession` syntax highlighting.
 
-I have merged the ``shellsession`` syntax used by GitHub and the powerful ``shellscript`` syntax used by VS Code.
+I have merged the `shellsession` syntax used by GitHub and the powerful `shellscript` syntax used by VS Code.
 
 > [!NOTE]
 > You may also be interested in [regex-syntax](https://github.com/Robot-Inventor/regex-syntax) for syntax highlight of regular expressions.
 
 ## Why?
 
-This project was created to more properly syntax highlight ``shellsession`` in [Shiki.js](https://shiki.style/).
+This project was created to more properly syntax highlight `shellsession` in [Shiki.js](https://shiki.style/).
 
 The grammar file used by Shiki does not highlight the first command in Shell Session, but it is difficult to change the existing behavior for [several reasons](https://github.com/shikijs/textmate-grammars-themes/issues/43).
 
-If you load shell-session-syntax as a custom language grammar in Shiki, you will get better syntax highlighting of ``shellsession``.
+If you load shell-session-syntax as a custom language grammar in Shiki, you will get better syntax highlighting of `shellsession`.
 
 |              Shiki's default syntax               |                  shell-session-syntax                  |
 | :-----------------------------------------------: | :----------------------------------------------------: |
@@ -23,7 +23,7 @@ This project automatically generates the grammar file. It uses [better-shell-syn
 
 ## Usage
 
-To use shell-session-syntax in Shiki, please download ``./syntaxes/shell-session.tmLanguage.json`` or install the package and load it as a custom language grammar. It automatically overwrites the default ``shellsession`` grammar.
+To use shell-session-syntax in Shiki, please download `./syntaxes/shell-session.tmLanguage.json` or install the package and load it as a custom language grammar. It automatically overwrites the default `shellsession` grammar.
 
 ```bash
 npm install @robot-inventor/shell-session-syntax
