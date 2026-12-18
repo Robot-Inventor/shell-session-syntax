@@ -10,10 +10,9 @@
     "syntaxes"
   ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "node ./scripts/generate.ts && tsc",
+    "build": "node ./scripts/generate.ts && tsrs",
     "ci:version": "changeset version",
-    "ci:publish": "tsc && changeset publish"
+    "ci:publish": "tsrs && changeset publish"
   },
   "publishConfig": {
     "access": "public",
@@ -36,7 +35,7 @@
     "@types/node": "^26.6.5",
     "rss-parser": "^3.13.0",
     "tar": "^8.0.0",
-    "typescript": "^7.0.0"
+    "tsrs": "^7.1.0-rc.5"
   },
   "dependencies": {
     "shiki": "^4.0.0"
