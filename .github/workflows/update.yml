@@ -13,23 +13,17 @@ jobs:
     update-grammar-file:
         runs-on: ubuntu-latest
 
-        strategy:
-            matrix:
-                node-version: [latest]
-
         steps:
             - uses: actions/checkout@v7
-              with:
-                  ref: main
-            - name: Use Node.js ${{ matrix.node-version }}
-              uses: actions/setup-node@v7
-              with:
-                  node-version: ${{ matrix.node-version }}
-            - run: npm ci
-            - run: npm run build
+            - uses: oven-sh/setup-bun@v2
+
+            - run: bun install --frozen-lockfile
+            - run: bun run build
+
             - name: Get current date
               id: date
               run: echo "::set-output name=date::$(date +'%Y-%m-%d')"
+
             - uses: peter-evans/create-pull-request@v8
               with:
                   commit-message: "fix: auto-update grammar file (${{ steps.date.outputs.date }})"

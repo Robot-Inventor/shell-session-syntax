@@ -10,7 +10,7 @@
     "syntaxes"
   ],
   "scripts": {
-    "build": "node ./scripts/generate.ts && tsrs",
+    "build": "bun ./scripts/generate.ts && tsrs",
     "ci:version": "changeset version",
     "ci:publish": "tsrs && changeset publish"
   },

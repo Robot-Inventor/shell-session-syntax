@@ -61,7 +61,7 @@ console.log(html);
 To update the grammar file, run the following command. It automatically downloads the latest upstream grammar files and applies patches.
 
 ```bash
-npm run build
+bun run build
 ```
 
 ## Grammar Sources
