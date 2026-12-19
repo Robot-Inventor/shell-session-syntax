@@ -31,7 +31,7 @@
     "ci:publish": "tsrs && changeset publish"
   },
   "dependencies": {
-    "shiki": "^4.0.0"
+    "shiki": "^4.6.1"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",
