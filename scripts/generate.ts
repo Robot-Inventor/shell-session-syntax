@@ -1,9 +1,7 @@
-import * as tar from "tar";
 import Parser from "rss-parser";
 import fs from "node:fs";
 import path from "node:path";
 
-const TEMPORARY_DIRECTORY = "temp";
 const OUTPUT_DIRECTORY = "syntaxes";
 const JSON_INDENT = 4;
 
@@ -110,20 +108,15 @@ const fetchShellSessionGrammar = async (): Promise<{ grammar: ShellSessionGramma
 
     const grammar = await fetchBinary(grammarURL);
 
-    if (!fs.existsSync(TEMPORARY_DIRECTORY)) {
-        fs.mkdirSync(TEMPORARY_DIRECTORY);
+    const archive = new Bun.Archive(grammar);
+    const files = await archive.files();
+    const shellSessionGrammarFile = files.get("linguist-grammars/text.shell-session.json");
+
+    if (!shellSessionGrammarFile) {
+        throw new Error("Failed to get the shell session grammar");
     }
 
-    const grammarPath = path.join(TEMPORARY_DIRECTORY, "linguist-grammars.tar.gz");
-    fs.writeFileSync(grammarPath, Buffer.from(grammar));
-
-    await tar.x({
-        cwd: TEMPORARY_DIRECTORY,
-        file: grammarPath
-    });
-
-    const shellSessionGrammarPath = path.join(TEMPORARY_DIRECTORY, "linguist-grammars", "text.shell-session.json");
-    const shellSessionGrammar = fs.readFileSync(shellSessionGrammarPath, "utf-8");
+    const shellSessionGrammar = await shellSessionGrammarFile.text();
 
     return {
         grammar: JSON.parse(shellSessionGrammar) as ShellSessionGrammar,
