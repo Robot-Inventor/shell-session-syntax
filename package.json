@@ -1,6 +1,6 @@
 {
   "name": "@robot-inventor/shell-session-syntax",
-  "version": "4.5.0",
+  "version": "4.5.1",
   "description": "Grammar files for better syntax highlight of Shell Session.",
   "homepage": "https://github.com/Robot-Inventor/shell-session-syntax#readme",
   "bugs": {

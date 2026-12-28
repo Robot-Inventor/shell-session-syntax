@@ -1,5 +1,11 @@
 # @robot-inventor/shell-session-syntax
 
+## 4.5.1
+
+### Patch Changes
+
+- [#403](https://github.com/Robot-Inventor/shell-session-syntax/pull/403) [`451d8c9`](https://github.com/Robot-Inventor/shell-session-syntax/commit/451d8c98ca6a8cb5807735aae1cf168b9e1c493f) Thanks [@github-actions](https://github.com/apps/github-actions)! - fix: auto-update grammar file (2026-12-28)
+
 ## 4.5.0
 
 ### Minor Changes
