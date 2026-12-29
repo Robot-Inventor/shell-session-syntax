@@ -32,7 +32,7 @@
     "ci:publish": "tsrs -p tsconfig.build.json && changeset publish"
   },
   "dependencies": {
-    "shiki": "^4.8.2"
+    "shiki": "^4.8.3"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",
